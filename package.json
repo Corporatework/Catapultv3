@@ -1,0 +1,16 @@
+{
+  "name": "catapultv3",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "servers/*"
+  ],
+  "trustedDependencies": [
+    "@firebase/util",
+    "protobufjs"
+  ],
+  "dependencies": {
+    "ngrok": "^5.0.0-beta.2"
+  }
+}
